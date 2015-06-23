@@ -1,11 +1,11 @@
-The Scenarioo Java API is a Java library that helps you produce correct Scenarioo documentations in your file system, out of your UI tests, such that the Scenarioo web application can read those documentations and present them to your stakeholders and let them browse it.
+The Scenarioo Writer Library for Java helps you produce correct Scenarioo documentations in your file system, out of your UI tests, such that the Scenarioo web application can read those documentations and present them to your stakeholders and let them browse it.
 
 ## Getting the Java library as a JAR
 
-To use the Scenarioo-API as a dependency in your Java project (with Maven, Gradle, Ivy, etc.) we recommend to get the packaged library from our Maven-Repo:
+To use the Scenarioo Writer library as a dependency in your Java project (with Maven, Gradle, Ivy, etc.) we recommend to get the packaged library from our Maven-Repo:
 https://github.com/scenarioo/mvn-repo 
 
-We recommend to always use the latest version of the API with same major version as the web application of scenarioo you have installed in your project.
+We recommend to always use the latest version of the library with same major version as the web application of scenarioo you have installed in your project.
 
 The following example shows the correct gradle dependency for using scenarioo in your Java project:
  
@@ -21,12 +21,12 @@ The following example shows the correct gradle dependency for using scenarioo in
 
 You can also see it here: https://github.com/scenarioo/scenarioo/blob/develop/build.gradle
 
-You can also find the latest release of the Java API as a JAR file here for download:
+You can also find the latest release of the Java library as a JAR file here for download:
 https://github.com/scenarioo/mvn-repo/tree/master/org/scenarioo/scenarioo-java
 
 ## Example Sources
 
-In the scenarioo github repository there is an extensive and detailed example on how to produce the same documentation content data, that you can browse in the demo scenarioo application, using the Java API of scenarioo. The example is no real UI test, the application and the testing toolkit is just simulated to demonstrate the concept, how you would use the scenarioo API in a usual JUnit-UI-Test-Setup (mo matter which UI testing toolkit you are using).
+In the scenarioo github repository there is an extensive and detailed example on how to produce the same documentation content data, that you can browse in the demo scenarioo application, using the Java library of scenarioo. The example is no real UI test. The application and the testing toolkit is just simulated to demonstrate the concept, how you would use the Scenarioo Writer library in a usual JUnit-UI-Test-Setup (no matter which UI testing toolkit you are using).
 
 You can find the full example here: [scenarioo-docu-generation-example](https://github.com/scenarioo/scenarioo/tree/master/scenarioo-docu-generation-example) 
 
