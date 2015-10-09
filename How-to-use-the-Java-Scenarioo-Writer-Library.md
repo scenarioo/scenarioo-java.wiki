@@ -22,13 +22,23 @@ The following example shows the correct gradle dependency for using scenarioo in
 You can also find the latest release of the Java library as a JAR file here for download:
 https://github.com/scenarioo/mvn-repo/tree/master/org/scenarioo/scenarioo-java
 
+## Tutorial
+
+Our tutorial on our webpage describes basic usage of the Writer library:
+http://scenarioo.github.io/tutorial.html
+
 ## Example Sources
 
-In the scenarioo github repository there is an extensive and detailed example on how to produce the same documentation content data, that you can browse in the demo scenarioo application, using the Java library of scenarioo. The example is no real UI test. The application and the testing toolkit is just simulated to demonstrate the concept, how you would use the Scenarioo Writer library in a usual JUnit-UI-Test-Setup (no matter which UI testing toolkit you are using).
+There are currently two examples:
 
-You can find the full example here: [scenarioo-docu-generation-example](https://github.com/scenarioo/scenarioo/tree/master/scenarioo-docu-generation-example) 
+* **Hello Scenarioo Example at https://github.com/scenarioo/scenarioo-hello-world**
+A small minimal integration of scenarioo with real selenium webtests for a static dummy webpage example.
 
-Following sections will describe most important aspects of this example.
+* **Full and abstract Scenarioo Docu Generation Example at https://github.com/scenarioo/scenarioo/tree/master/scenarioo-docu-generation-example**
+Extensive and detailed example on how to produce the same documentation content data, that you can browse in the demo scenarioo application, using the Java library of scenarioo. The example contains no real UI tests. The application and the testing toolkit is just simulated to demonstrate the concept, how you would use the Scenarioo Writer library in a usual JUnit-UI-Test-Setup (no matter which UI testing toolkit you are using).
+This demo demonstrates most of the scenarioo features.
+
+Following sections will describe most important aspects of this examples.
 
 ## Integrate Scenarioo in JUnit tests
 
