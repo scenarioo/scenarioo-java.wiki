@@ -22,10 +22,27 @@ The following example shows the correct gradle dependency for using scenarioo in
 You can also find the latest release of the Java library as a JAR file here for download:
 https://github.com/scenarioo/mvn-repo/tree/master/org/scenarioo/scenarioo-java
 
+
+## Basic usage
+
+Use instances of the `ScenarioDocuWriter` to write Scenarioo files. Each instance can be used to write multiple objects but in the end it has to be flushed using the `flush()` method. After using `flush()` the `ScenarioDocuWriter` instance can not be used anymore and you need to create a new instance for further API calls.
+
+In one CI build run, you should store the following objects using the Scenarioo Writer API:
+
+* Call `saveBranchDescription(branch)` once to store the *branch* information
+* Call `saveBuildDescription(build)` once to store the *build* information
+* Call `saveUseCase(useCase)` once for each *use case* you want to document
+* Call `saveScenario(useCaseName, scenario)` once for each *scenario* you want to document inside a use case
+* Step:
+  * Call `saveScreenshotAsPng(useCaseName, scenarioName, stepIndex, screenshot)` to store the *screenshot* image as a PNG file for each step you want to document
+* Call `saveStep(useCaseName, scenarioName, step)` once for each *step* you want to document inside a scenario (use `getScreenshotFile(useCaseName, scenarioName, stepIndex)` to retrieve the filename of the PNG screenshot file to set it in the Step object)
+
+
 ## Tutorial
 
 Our tutorial on our webpage describes basic usage of the Writer library:
 http://scenarioo.github.io/tutorial.html
+
 
 ## Example Sources
 
