@@ -1,14 +1,36 @@
-Make sure you have cloned out the scenarioo maven repository as `../mvn-repo` relative to your scenarioo-java directory (scenarioo-java has been extracted out of the scenarioo-repository in issue #150)
+# Repository
 
-1. From your scenarioo-java directory `cd ../mvn-repo` 
-2. Run `git pull` to fetch all changes in the maven repository
-3. `cd ../scenarioo-java`
-4. Set final version number in `build.gradle` to a version that is not present in mvn-repo yet 
-    * for productive releases from master branch: do not use the `SNAPSHOT` tag in version number (this should already be done if you're on the master branch, otherwise remove and commit it)
-    * if not on master branch: Bump version in `build.gradle` to next patch release and add `SNAPSHOT` tag (used to mark that this API release is not a final version when published to the maven repository)
-5. commit your changes (the new version number)
-5. run `./gradlew clean build publish`
-6. `cd ../mvn-repo`
-7. Commit and push new files and directories to repository with the the following commit message format    
+Releases of the Scenarioo Java Writer are hosted in our own Maven repository on github named `mvn-repo`.
+
+# Branching strategy
+
+The `scenarioo-java` repository has two branches: `develop` for developing the next release and `master` for all published releases.
+
+The `mvn-repo` has just one `master` branch.
+
+# Release a new API version
+
+Precondition: Before considering a release, make sure that the new version is well tested. If you are not 100% sure about the quality of the code, make a release candidate first and test it well in a realistic environment.
+
+## Release to master branch
+
+1. If not done yet: Clone the `mvn-repo` repository and the `scenarioo-java` into two folders that are located in the same parent directory.
+2. Make sure you have the latest version of the `mvn-repo` by running `git pull` in this repo.
+3. Finalize the code in the `develop` branch of `scenarioo-java` by setting the correct version number in the `build.gradle` file. This version number must not exist yet in the `mvn-repo`. Remove `SNAPSHOT` from the version number and add `-RCx` for release candidates where `x` is the RC number.
+4. Make sure the build runs on the `develop` branch by running `./gradlew clean build`. Then commit to `develop`.
+5. Now checkout the `master` branch and merge `develop` into it, commit.
+6. Still on the `master` branch, add a tag with the release version number and push the tag.
+7. Checkout `develop` again, change the version in `build.gradle` to the next `x.y.z-SNAPSHOT` version and commit. `x.y` corresponds to the last release version and `z` is incremented by one compared to the last release.
+
+## Release to maven repository
+
+1. Checkout the `master` branch tag that contains the release you just made.
+2. run `./gradlew clean build publish`
+3. `cd ../mvn-repo`
+4. Commit and push new files and directories to repository with the the following commit message format    
     new scenarioo-java version x.y.z
-8. Change the version used in the webapplication (repository 'scenarioo' on appropriate branch) to use the newer version and commit.
+5. Change the version used in the webapplication (repository 'scenarioo' on appropriate branch) to use the newer version and commit.
+
+## Write release notes
+
+Write release notes for the new release on GitHub ([here](https://github.com/scenarioo/scenarioo-java/releases))
