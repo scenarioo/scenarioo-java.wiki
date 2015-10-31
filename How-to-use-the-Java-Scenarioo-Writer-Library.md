@@ -46,16 +46,14 @@ http://scenarioo.github.io/tutorial.html
 
 ## Example Sources
 
-There are currently two examples:
+There are currently three examples:
 
-* **Hello Scenarioo Example at https://github.com/scenarioo/scenarioo-hello-world**
-A small minimal integration of scenarioo with real selenium webtests for a static dummy webpage example.
+* **Pizza Delivery Example at https://github.com/scenarioo/pizza-delivery**: This is the latest example and it contains an integration of Scenarioo that is quite close to what you would use in a real project. This is a good starting point for integrating Scenarioo into your JUnit / Selenium based project.
 
-* **Full and abstract Scenarioo Docu Generation Example at https://github.com/scenarioo/scenarioo/tree/master/scenarioo-docu-generation-example**
-Extensive and detailed example on how to produce the same documentation content data, that you can browse in the demo scenarioo application, using the Java library of scenarioo. The example contains no real UI tests. The application and the testing toolkit is just simulated to demonstrate the concept, how you would use the Scenarioo Writer library in a usual JUnit-UI-Test-Setup (no matter which UI testing toolkit you are using).
+* **Hello Scenarioo Example at https://github.com/scenarioo/scenarioo-hello-world**: A small minimal integration of scenarioo with real selenium webtests for a static dummy webpage example.
+
+* **Full and abstract Scenarioo Docu Generation Example at https://github.com/scenarioo/scenarioo/tree/master/scenarioo-docu-generation-example**: Extensive and detailed example on how to produce the same documentation content data, that you can browse in the demo scenarioo application, using the Java library of scenarioo. The example contains no real UI tests. The application and the testing toolkit is just simulated to demonstrate the concept, how you would use the Scenarioo Writer library in a usual JUnit-UI-Test-Setup (no matter which UI testing toolkit you are using).
 This demo demonstrates most of the scenarioo features.
-
-Following sections will describe most important aspects of this examples.
 
 ## Integrate Scenarioo in JUnit tests
 
