@@ -16,7 +16,7 @@ The following example shows the correct gradle dependency for using scenarioo in
       }
 
       dependencies {
-         compile 'org.scenarioo:scenarioo-java:2.0.0'
+         compile 'org.scenarioo:scenarioo-java:2.1.0'
       }
 
 You can also find the latest release of the Java library as a JAR file here for download:
